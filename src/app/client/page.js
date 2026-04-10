@@ -1,5 +1,5 @@
-export const metadata = { title: 'Client – Kang Solution' };
-
+// export const metadata = { title: 'Client – Kang Solution' };
+'use client'
 const clients = [
   { name: 'PT. Maju Bersama',      sector: 'Properti',       initial: 'MB', projects: 5 },
   { name: 'Graha Nusantara Group', sector: 'Real Estate',    initial: 'GN', projects: 3 },
