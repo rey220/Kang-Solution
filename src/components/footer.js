@@ -136,6 +136,7 @@ export default function Footer() {
           <p style={{ color: '#6B3A2A', fontSize: '13px' }}>
             © 2025 Kang Solution. All rights reserved.
           </p>
+
         </div>
       </div>
     </footer>
